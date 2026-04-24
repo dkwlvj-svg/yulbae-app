@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>고객 지원 — 출석부</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif; color: #1a1a1a; line-height: 1.7; background: #fff; }
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .subtitle { color: #666; margin-bottom: 40px; font-size: 1.05rem; }
+    h2 { font-size: 1.15rem; margin-top: 28px; margin-bottom: 10px; color: #4F8CFF; }
+    p, li { color: #333; font-size: 1rem; margin-bottom: 8px; }
+    ul { margin-left: 20px; }
+    a { color: #4F8CFF; }
+    .back { display: inline-block; margin-bottom: 20px; color: #666; text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: #4F8CFF; }
+    .contact-card { background: linear-gradient(135deg, #4F8CFF 0%, #6366F1 100%); color: #fff; padding: 32px; border-radius: 16px; margin: 24px 0 40px; text-align: center; }
+    .contact-card h3 { font-size: 1.3rem; margin-bottom: 8px; }
+    .contact-card a { color: #fff; font-size: 1.15rem; font-weight: 600; text-decoration: none; border-bottom: 2px solid rgba(255,255,255,0.5); }
+    .faq-item { border-top: 1px solid #eee; padding: 20px 0; }
+    .faq-item:last-child { border-bottom: 1px solid #eee; }
+    .faq-q { font-weight: 600; margin-bottom: 6px; }
+    .faq-a { color: #555; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">← 홈으로</a>
+    <h1>고객 지원</h1>
+    <p class="subtitle">궁금한 점이나 불편한 점이 있으시면 언제든 연락 주세요.</p>
+
+    <div class="contact-card">
+      <h3>📧 이메일 문의</h3>
+      <a href="mailto:dkwlvj@gmail.com">dkwlvj@gmail.com</a>
+      <p style="margin-top: 12px; font-size: 0.9rem; opacity: 0.9;">평일 기준 1~2일 내에 답변 드립니다.</p>
+    </div>
+
+    <h2>자주 묻는 질문</h2>
+
+    <div class="faq-item">
+      <p class="faq-q">Q. 데이터가 서버에 저장되나요?</p>
+      <p class="faq-a">A. 아니요. 출석부 앱은 완전한 오프라인 앱입니다. 모든 데이터는 사용자의 기기 내부에만 저장됩니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Q. 기기를 바꾸면 데이터는 어떻게 되나요?</p>
+      <p class="faq-a">A. iCloud 기기 백업이 활성화되어 있으면 새 기기 복원 시 데이터가 함께 이전됩니다. 중요한 기록은 CSV 내보내기 기능으로 미리 백업하는 것을 권장합니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Q. 출석 기록을 엑셀로 받을 수 있나요?</p>
+      <p class="faq-a">A. 네. 앱 내 내보내기 기능을 통해 기간별 출결 기록을 CSV 파일로 내보낼 수 있으며, 엑셀이나 Numbers에서 바로 열 수 있습니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Q. 반이나 학생을 잘못 삭제했어요.</p>
+      <p class="faq-a">A. 기기 내 저장 방식의 특성상 삭제된 항목은 복구가 어렵습니다. 주요 데이터는 CSV로 주기적으로 내보내시는 것을 권장드립니다.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Q. 기능 제안이나 버그 신고는 어디에 하나요?</p>
+      <p class="faq-a">A. 위의 이메일로 보내주시면 적극 반영하겠습니다. 재현 가능한 버그의 경우 스크린샷과 iOS 버전을 함께 보내주시면 빠르게 해결할 수 있습니다.</p>
+    </div>
+
+    <h2>앱 정보</h2>
+    <ul>
+      <li>앱 이름: 출석부</li>
+      <li>최소 지원 버전: iOS 17.0 이상</li>
+      <li>지원 기기: iPhone</li>
+      <li>지원 언어: 한국어</li>
+    </ul>
+  </div>
+</body>
+</html>
